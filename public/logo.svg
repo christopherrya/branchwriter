@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 64" fill="none">
+  <!-- Branchwriter — origami mark + wordmark. Same opacity-tier facet language
+       as Discloser; folded-paper Y silhouette with terracotta branch-tip dots. -->
+
+  <!-- Trunk -->
+  <polygon points="26,32 38,32 38,56 26,56" fill="#1A1612"/>
+  <polygon points="26,32 38,32 42,26 22,26" fill="#1A1612" opacity="0.78"/>
+  <polygon points="38,32 42,26 42,50 38,56" fill="#1A1612" opacity="0.55"/>
+
+  <!-- Left branch -->
+  <polygon points="26,32 22,26 8,12 12,18" fill="#1A1612"/>
+  <polygon points="22,26 8,12 10,8 24,22" fill="#1A1612" opacity="0.78"/>
+
+  <!-- Right branch -->
+  <polygon points="38,32 42,26 56,12 52,18" fill="#1A1612"/>
+  <polygon points="42,26 56,12 54,8 40,22" fill="#1A1612" opacity="0.78"/>
+
+  <!-- Branch-tip accents -->
+  <circle cx="9" cy="10" r="3" fill="#E76F51"/>
+  <circle cx="55" cy="10" r="3" fill="#E76F51"/>
+
+  <!-- Wordmark — IBM Plex Mono to match the in-app type. -->
+  <text x="80" y="46"
+        font-family="IBM Plex Mono, ui-monospace, SFMono-Regular, Menlo, monospace"
+        font-weight="600"
+        font-size="32"
+        letter-spacing="-0.5"
+        fill="#1A1612">Branchwriter</text>
+</svg>
